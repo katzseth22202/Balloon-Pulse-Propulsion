@@ -25,9 +25,13 @@ A suggested one is below.
   20 kg and about 11.7 cm deep. Clearance from the disk's rim to the bore is 5.05 cm, and the disk
   is struck whole to 4.0 cm off center.
 - The parent's two "0.5 m across" lines (in `sec:charge_pusher_depth`, the disk's exposure, and in the
-  Parker carbon--carbon paragraph) are stale. They describe an earlier disk. The parent now writes the
-  bore as "0.25 m in radius" in both places it is named. The stale lines, and the edge-to-face ratio
-  of 139 that came from them, are flagged on the parent side and not yet changed. Use 40 cm.
+  Parker carbon--carbon paragraph) were stale. They described the earlier, wider disk that the impact
+  simulation's CME-drift run used. The parent now prints 40 cm and writes the bore as "0.25 m in
+  radius" in both places it is named. Its sunlight and CME drifts are rescaled to the 40 cm disk with
+  the simulation's own force law, which is linear in area at fixed mass. Every drift falls 31 to 36%.
+  The edge-to-face area ratio is 112, not 139. The worst case is 9 m/s and 16 km, which needs about
+  15 g of cold gas, inside the 25 g carried. No conclusion changes. The child's text quotes none of
+  these numbers, so nothing needs copying down.
 
 ## Premise corrections
 
