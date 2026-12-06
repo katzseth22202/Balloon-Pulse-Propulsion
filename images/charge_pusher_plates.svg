@@ -25,7 +25,9 @@
 
   </defs>
   <rect id="background" width="1260" height="830" fill="#ffffff"/>
-  <text x="20.0" y="40.0" text-anchor="start" class="title"><tspan x="20.0" dy="0em">(a) The push at 400 km</tspan></text>
+  <text x="20.0" y="40.0" text-anchor="start" class="title"><tspan x="20.0" dy="0em">(a)</tspan></text>
+  <rect x="56.0" y="21.0" width="24.0" height="24" rx="12" fill="#222"/><text x="68.0" y="38.0" text-anchor="middle" class="small bold" style="fill:#fff">1</text>
+  <text x="88.0" y="40.0" text-anchor="start" class="title"><tspan x="88.0" dy="0em">The push at 400 km</tspan></text>
   <rect x="148.0" y="172.0" width="124.0" height="64.0" fill="#EEF2F5" stroke="#1F5F8B" stroke-width="2"/>
   <text x="210.0" y="209.0" text-anchor="middle" class="small" style="fill:#1F5F8B"><tspan x="210.0" dy="0em">launch unit</tspan></text>
   <line x1="210.0" y1="160.0" x2="210.0" y2="112.0" stroke="#1F5F8B" stroke-width="3.5" marker-end="url(#arrowBlue)"/>
@@ -59,7 +61,9 @@
   <path d="M 60.0,394.0 L 130.0,356.0" class="leader"/>
   <text x="10.0" y="290.0" text-anchor="start" class="small" style="fill:#6B7780"><tspan x="10.0" dy="0em">skirt</tspan></text>
   <path d="M 44.0,294.0 L 103.5,338.0" class="leader"/>
-  <text x="440.0" y="40.0" text-anchor="start" class="title"><tspan x="440.0" dy="0em">(b) The departure at periapsis</tspan></text>
+  <text x="440.0" y="40.0" text-anchor="start" class="title"><tspan x="440.0" dy="0em">(b)</tspan></text>
+  <rect x="476.0" y="21.0" width="24.0" height="24" rx="12" fill="#222"/><text x="488.0" y="38.0" text-anchor="middle" class="small bold" style="fill:#fff">3</text>
+  <text x="508.0" y="40.0" text-anchor="start" class="title"><tspan x="508.0" dy="0em">The departure at periapsis</tspan></text>
   <rect x="580.0" y="128.0" width="80.0" height="52.0" fill="#EEF2F5" stroke="#1F5F8B" stroke-width="2"/>
   <text x="620.0" y="159.0" text-anchor="middle" class="small" style="fill:#1F5F8B"><tspan x="620.0" dy="0em">ship</tspan></text>
   <line x1="620.0" y1="118.0" x2="620.0" y2="70.0" stroke="#1F5F8B" stroke-width="3.5" marker-end="url(#arrowBlue)"/>
@@ -90,7 +94,9 @@
   <text x="832.0" y="470.0" text-anchor="end" class="small" style="fill:#6B7780"><tspan x="832.0" dy="0em">Dashed: the bowl tilted</tspan><tspan x="832.0" dy="1.2em">on its spring's cells.</tspan></text>
   <path d="M 748.5,452.0 L 746.5,337.0" class="leader"/>
   <text x="440.0" y="600.0" text-anchor="start" class="small"><tspan x="440.0" dy="0em">The same sprung assembly's second</tspan><tspan x="440.0" dy="1.2em">face: a bowl whose depth is half</tspan><tspan x="440.0" dy="1.2em">its diameter. A compact impactor</tspan><tspan x="440.0" dy="1.2em">of about 1 kg threads the hole</tspan><tspan x="440.0" dy="1.2em">and strikes the polyethylene</tspan><tspan x="440.0" dy="1.2em">charge at the focus. The ship tilts</tspan><tspan x="440.0" dy="1.2em">the assembly on its spring to put</tspan><tspan x="440.0" dy="1.2em">the bowl's line on each impactor.</tspan><tspan x="440.0" dy="1.2em">Dotted: a bare impactor's line</tspan><tspan x="440.0" dy="1.2em">if the charge fails to deploy.</tspan><tspan x="440.0" dy="1.2em">One pulse a second, 0.25 g.</tspan></text>
-  <text x="860.0" y="40.0" text-anchor="start" class="title"><tspan x="860.0" dy="0em">(c) The boost at the Sun</tspan></text>
+  <text x="860.0" y="40.0" text-anchor="start" class="title"><tspan x="860.0" dy="0em">(c)</tspan></text>
+  <rect x="896.0" y="21.0" width="24.0" height="24" rx="12" fill="#222"/><text x="908.0" y="38.0" text-anchor="middle" class="small bold" style="fill:#fff">5</text>
+  <text x="928.0" y="40.0" text-anchor="start" class="title"><tspan x="928.0" dy="0em">The boost at the Sun</tspan></text>
   <rect x="988.0" y="140" width="44" height="52" fill="#EEF2F5" stroke="#1F5F8B" stroke-width="2"/>
   <rect x="988.0" y="198" width="44" height="30" rx="9" fill="#DCE7EE" stroke="#1F5F8B" stroke-width="1.6"/>
   <rect x="1068.0" y="140" width="44" height="52" fill="#EEF2F5" stroke="#1F5F8B" stroke-width="2"/>
