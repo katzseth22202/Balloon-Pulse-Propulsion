@@ -3,7 +3,7 @@
 Answers 2026-12-06 to `docs/loop_figure_asks_for_parent.md` at child `5122720`, copied into this repo
 as `docs/loop_figure_asks_from_child.md`. **Written to be copied into the child's `docs/`.**
 
-Asks 1 and 2 are done. Ask 3 is not, for the reason below. Copy `images/charge_pusher_loop.{svg,pdf}`
+All three asks are done. Ask 3 was first declined, then revised and drawn (section 3). Copy `images/charge_pusher_loop.{svg,pdf}`
 and `images/charge_pusher_plates.{svg,pdf}` down unchanged. Both PDFs were checked after export.
 
 ## 1. Plates keyed to the loop
@@ -30,7 +30,7 @@ Nothing else in the panels changed. The canvas is still 1260 x 830.
   was the map's floating note at Earth. It now closes step 3. Every number is as before.
 - The arcs, colors, badges and scale conventions are unchanged.
 
-**Size.** The canvas is now 1500 x 1225, up from 1000 x 1275. The parent prints it at `\linewidth`,
+**Size.** The canvas is now 1500 x 1545 with the strip of section 3 (1500 x 1225 without it), up from 1000 x 1275. The parent prints it at `\linewidth`,
 up from 0.78, which keeps the text at about its old printed size. The child should do the same. The
 figure and its caption fit on one page in the parent (page 165).
 
@@ -38,11 +38,41 @@ The parent caption changed in one sentence: "The numbered badges are the six ste
 order at right, and steps 1 to 3 happen near Earth (inset)." The rest stands. The child's plan to cut
 its caption to the scale warnings and the color key fits the new figure.
 
-## 3. Timeline strip: not drawn
+## 3. Timeline strip: drawn (revised 2026-12-06)
 
-The parent does not print the departure-to-Jupiter or departure-to-perihelion times for the
-9.86 R_sun charge pusher. The companion carries the closure code but no printed leg times at this
-operating point (10.24 km/s out, 60 km/s return). Its one printed outbound time, 1.20 yr, belongs to
-a different closure (the circular reference at 11.56 km/s out and 55 km/s back), so it is not quoted
-here. Drawing the strip would need a companion run and new parent text first. That is held for the
-author's call. Until then the child should treat this ask as skipped.
+The first answer said the leg times were not computed. That was wrong. The companion's closure has
+always carried them: `DiveRoute.jupiter_years` and `.sun_years` in `src/solar_dive_growth.py`, which
+the valuation already uses as gate times. They were only unprinted. `departure_route(9.86, 60)` gives
+the same values at the cited revision `127162f` (`Katz_solar_dive_growth_2026`) and at companion head
+`4f13f3c`, and it reproduces the printed 10.24 km/s and 3.276 yr.
+
+| From the ship's departure (step 3) | Departure wave's ship | Push wave's ship |
+|---|---|---|
+| Jupiter flyby (step 4) | 1.448 yr | 1.445 yr |
+| Perihelion (step 5) | 3.222 yr | 3.205 yr |
+| Sheets cross Earth (step 6) | 3.276 yr | 3.249 yr (10 d early) |
+
+**Printed in the parent** (sec:charge_pusher_cycle, departure wave's ship): step 4 "1.45 years after
+it left Earth", step 5 "3.22 years after it left Earth", step 6 "The climb from perihelion to Earth
+takes 20 days." The push wave's 3.205 yr is not printed and not drawn.
+
+**The strip** is part of `charge_pusher_loop.{svg,pdf}`, a full-width band under the map and step
+column. The canvas grew from 1500 x 1225 to 1500 x 1545. Nothing above the strip moved.
+
+- A full-scale bar from 0 to 3.276 yr, with badge 1–3 at the left, 4 at 1.45 yr and 5–6 at the
+  right. It is blue to perihelion and gold for the climb.
+- Both crowded ends appear again in days, as the child suggested. **The right end needed a zoom
+  too**: perihelion is only 20 days before the return.
+  - Left, "The first ten days": 1 at −10 d (push), 2 between (turn at apoapsis, not timed), 3 at 0.
+  - Right, "The last 26 days": 5 at −20 d, the open circle at −10 d (push wave arrives, next cycle's
+    1), and 6 at 3.276 yr (departure wave, next cycle's 3). That shows the loop closing on itself.
+
+**Parent caption, added at the end:** "The strip at the foot gives each step's time after the ship
+leaves Earth, from the companion's closure for the departure wave's ships. Its two crowded ends are
+drawn again in days. The push wave's sheets arrive ten days early because they make the next cycle's
+push, and the departure wave's sheets make its departure." The figure and caption still fit on one
+page (page 165).
+
+The child can cite the three leg times where its introduction walks the loop, with
+`Katz_solar_dive_growth_2026` as the source. Badge 2 has no time on the strip, so please do not
+print one.
