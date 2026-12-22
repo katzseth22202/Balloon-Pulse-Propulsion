@@ -2864,12 +2864,14 @@ say push plate.
 
 **What each returning wave carries** (settled 2026-12-22): ships are dedicated by role (`balance()` in
 the companion's `solar_dive_growth.py`). At 9.86 R_sun ~74% are **push-wave ships**, each returning
-267 t of **Kapton sheets** ten days early at 87 km/s. The rest are **departure-wave ships**, each
-returning 384 t at 60 km/s: all **graphite disks** while the fleet grows, ~30% disks and the rest
+268 t of **Kapton sheets** ten days early at 87 km/s. The rest are **departure-wave ships**, each
+returning 387 t at 60 km/s: all **graphite disks** while the fleet grows, ~30% disks and the rest
 Kapton sheets for L1 deliveries once it runs level. One departure spends ~30 t, ~1900 disks.
 **Departure disks cost $20/kg** (Seth, 2026-12-22; bulk molded graphite, a hypothesis), which makes
 the headline **$96, $130 / $157** at 9.86 R_sun and $74, $86 / $89 at 4 R_sun. The companion still
 prices them as $3/kg sheet ($156.1 dear), so its printout is $0.5 under the paper's.
+(Masses are the adopted headline's, x1.2 charge; the older 267 / 384 t and 7.1 t of Sun-wave disks,
+now 6.7 t, are the matched-charge design's.)
 _Avoid_: "384 t of Kapton sheets", "the departure wave's sheets". "Graphite disks" alone is
 ambiguous in a cost line; say Sun-wave disks or departure disks.
 
@@ -5764,7 +5766,7 @@ seed, because nothing comes home until a loaded ship has flown the whole loop. R
 $34M-$1.21B) (Seth, 2026-10-16: "we should be honest"). Then make the amortization argument.
 Print both ends per fleet kg; ADR 0072 gives only the cheap end. The smaller seed is answered
 (S29/S63, aim ADR 0088): one smaller unit, only the Sun plate indivisible, 2 ships +$3 / +$11 at
-Parker's depth. The headline seed is 568 t / 674 t (3.7 / 4.2 and 4.8 / 5.6 ships); the figures in
+Parker's depth. The headline seed is 568 t / 675 t (3.7 / 4.2 and 4.8 / 5.6 ships); the figures in
 the table above predate the disk floor.
 
 **Depth: 9.86 R_sun headlines, 4 R_sun is the upgrade** (decided 2026-10-16 grill): 9.86 R_sun is
