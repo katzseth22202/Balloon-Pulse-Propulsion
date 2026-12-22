@@ -70,7 +70,7 @@
   <rect x="752.0" y="182.0" width="24.0" height="24" rx="12" fill="#222"/><text x="764.0" y="199.0" text-anchor="middle" class="small bold" style="fill:#fff">5</text>
   <text x="786.0" y="200.0" text-anchor="start" class="small"><tspan x="786.0" dy="0em">Sun boost at 9.86 R⊙, disks head-on</tspan></text>
   <rect x="752.0" y="214.0" width="24.0" height="24" rx="12" fill="#222"/><text x="764.0" y="231.0" text-anchor="middle" class="small bold" style="fill:#fff">6</text>
-  <text x="786.0" y="232.0" text-anchor="start" class="small"><tspan x="786.0" dy="0em">Sheets return to Earth, 3.276 yr</tspan></text>
+  <text x="786.0" y="232.0" text-anchor="start" class="small"><tspan x="786.0" dy="0em">Next impactors reach Earth, 3.276 yr</tspan></text>
   <line x1="752.0" y1="250.0" x2="1172.0" y2="250.0" stroke="#CCC" stroke-width="1.0"/>
   <text x="752.0" y="276.0" text-anchor="start" class="bold"><tspan x="752.0" dy="0em">Key to the map</tspan></text>
   <line x1="752.0" y1="298.0" x2="794.0" y2="298.0" stroke="#1F5F8B" stroke-width="3"/>
@@ -78,7 +78,7 @@
   <line x1="752.0" y1="324.0" x2="794.0" y2="324.0" stroke="#C62828" stroke-width="3"/>
   <text x="804.0" y="330.0" text-anchor="start" class="small"><tspan x="804.0" dy="0em">Sun-wave disks, retrograde</tspan></text>
   <line x1="752.0" y1="350.0" x2="794.0" y2="350.0" stroke="#C9A227" stroke-width="3"/>
-  <text x="804.0" y="356.0" text-anchor="start" class="small"><tspan x="804.0" dy="0em">departure wave's sheets, 60 km/s</tspan></text>
+  <text x="804.0" y="356.0" text-anchor="start" class="small"><tspan x="804.0" dy="0em">departure wave's disks, 60 km/s</tspan></text>
   <line x1="752.0" y1="376.0" x2="794.0" y2="376.0" stroke="#C9A227" stroke-width="3" stroke-dasharray="9 5"/>
   <text x="804.0" y="382.0" text-anchor="start" class="small"><tspan x="804.0" dy="0em">push wave's sheets, 87 km/s</tspan></text>
   <line x1="752.0" y1="402.0" x2="794.0" y2="402.0" stroke="#6B7780" stroke-width="3" stroke-dasharray="4 6"/>

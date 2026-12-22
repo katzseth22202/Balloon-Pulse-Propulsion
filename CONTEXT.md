@@ -2838,7 +2838,7 @@ lifting stage reaches the growth push by a **Vertical lob**.
 impact sim ADRs 0060-0063):
 The paper's headline growth cycle. It runs on the three-synodic Earth -> Jupiter -> Sun -> Earth
 closure (`sec:three_synodic`). Returning Kapton sheets strike polyethylene charges held off a flat
-push plate at Earth, and the departure's compact impactors thread a hole in a bowl (ADR 0073, below). At the solar periapsis, graphite disks strike charges in a δ/D 0.5 paraboloid.
+push plate at Earth, and the departure's graphite disks thread a hole in a bowl (ADR 0073, below). At the solar periapsis, graphite disks strike charges in a δ/D 0.5 paraboloid.
 **No chamber and no nozzle (thermal or magnetic) flies anywhere in the loop.** The chamber and
 magnetic-nozzle sections stay in the paper as the **backup departure**, not the headline.
 _Avoid_: calling it "the Jovian dive cycle" without qualification. That name belongs to the
@@ -2861,6 +2861,17 @@ spring as one ~63 t assembly** (Seth). The push sets the mass; the departure use
 _Avoid_: "9.5 m across" for the plate (9.5 m is its radius).
 _Avoid_: "canted plate" for anything flown; it is retired. "The flat plate" alone is ambiguous;
 say push plate.
+
+**What each returning wave carries** (settled 2026-12-22): ships are dedicated by role (`balance()` in
+the companion's `solar_dive_growth.py`). At 9.86 R_sun ~74% are **push-wave ships**, each returning
+267 t of **Kapton sheets** ten days early at 87 km/s. The rest are **departure-wave ships**, each
+returning 384 t at 60 km/s: all **graphite disks** while the fleet grows, ~30% disks and the rest
+Kapton sheets for L1 deliveries once it runs level. One departure spends ~30 t, ~1900 disks.
+**Departure disks cost $20/kg** (Seth, 2026-12-22; bulk molded graphite, a hypothesis), which makes
+the headline **$96, $130 / $157** at 9.86 R_sun and $74, $86 / $89 at 4 R_sun. The companion still
+prices them as $3/kg sheet ($156.1 dear), so its printout is $0.5 under the paper's.
+_Avoid_: "384 t of Kapton sheets", "the departure wave's sheets". "Graphite disks" alone is
+ambiguous in a cost line; say Sun-wave disks or departure disks.
 
 **Visible sign** (decided 2026-10-19; S38): the departure hyperbola's mirror orientation whose
 stream arrives outside Earth's 66.1 deg occultation cone at the 600 km periapsis. It meets the
