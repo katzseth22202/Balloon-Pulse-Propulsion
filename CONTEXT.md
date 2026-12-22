@@ -2852,8 +2852,11 @@ spring as one ~63 t assembly** (Seth). The push sets the mass; the departure use
 - **Push plate**: flat, **9.5 m radius (19 m across)**, sandwich floor ~0.3 m, 2 m skirt hung on
   the craft's frame (not the plate's rim). Two springs (push plate left in orbit) are a priced
   sensitivity, within $1; its Moon-flown disposal nudge is 0-15 m/s (aim ADR 0076).
-- **Bowl**: a δ/D 0.5 paraboloid with a ~1 m hole and a 1 t collar. Its 12-19 t point-blast floor
-  never binds against the shared 63 t. Its law is x1.6-1.9 the flat plate's Isp. At 4 R_sun
+- **Bowl**: a δ/D 0.5 paraboloid with a ~1 m hole and a 1 t collar. Its charge sits on the axis at
+  **1.5 F** at 9.86 R_sun, not at the focus. The **departure disk** that threads the hole is graphite,
+  **15.6 kg, 0.8 m across, ~14 mm thick**, k 12.43, 2.02 MN s a pulse (aim c559cc7's headline).
+  _Avoid_: "about 1 kg" (that is the Sun disk) and "9 kg" (the sim's old k = 20 case).
+  The bowl's 12-19 t point-blast floor never binds against the shared 63 t. Its law is x1.6-1.9 the flat plate's Isp. At 4 R_sun
   (117 deg) the charge sits at **2.5 F**, costing 8-10% of `hole_ve` (sim Result 16).
 _Avoid_: "9.5 m across" for the plate (9.5 m is its radius).
 _Avoid_: "canted plate" for anything flown; it is retired. "The flat plate" alone is ambiguous;

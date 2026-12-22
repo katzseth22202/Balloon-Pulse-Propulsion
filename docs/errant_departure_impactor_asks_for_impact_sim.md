@@ -4,6 +4,12 @@ Raised 2026-10-20 in `Balloon-Pulse-Propulsion`. **Written to be copied into
 `puffsat_impact_simulation`.** Extends Result 14's bare-impactor case
 (`docs/departure_hole_answers_for_parent.md` section 4) from a missing charge to a missed aim.
 
+**Correction 2026-12-22: the flown disk is 15.6 kg, not ~9 kg.** The ~9 kg / ~8 mm / ~15 kg/m^2 below is
+Result 15's bare-hit case at k = 20. The headline flies k = 12.43 and 2.02 MN s a pulse, so each disk is
+15.6 kg, 0.8 m across, ~14 mm, ~31 kg/m^2, 55 GJ at 84 km/s (the 32-52 GJ below is the ~9 kg disk's).
+Its bare momentum is 1.3 MN s, so read the "~0.8 MN s" kick of item 3 as ~1.3 and item 5's "0.8-1.6" as
+1.3-2.6. The 0.89 m^2 footprint is unchanged: it is the 0.50 m^2 disk struck at 34 deg to the far wall.
+
 ## The goal (Seth, 2026-10-20)
 
 Survival is not the goal. A bad hit aborts the departure. The goal is that **the ship does not
